@@ -1,0 +1,36 @@
+# 常见编译输出和日志文件
+*.log
+*.exe
+*.dll
+*.obj
+*.o
+*.out
+*.tmp
+/build
+/dist
+/output
+
+# 常见的依赖包/库文件夹
+# 如果你是前端项目 (Node.js/Vue/React)
+/node_modules
+
+# 如果你是Python项目
+__pycache__/
+*.pyc
+
+# 如果你是Java项目 (Maven/Gradle)
+/target
+.idea/
+.vscode/
+
+# 操作系统/编辑器产生的临时文件
+.DS_Store
+Thumbs.db
+
+# 尝试排除一些常见的巨大的数据文件或压缩包（请根据你的实际情况添加）
+*.zip
+*.rar
+*.7z
+# 如果你的项目有很多图片素材，但你不想上传
+/assets/images_raw/
+/data/large_datasets/
